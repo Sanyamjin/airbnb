@@ -1,0 +1,8 @@
+<% if @listing.images.attached? %>
+  <div class="flex gap-4 flex-wrap">
+    <% @listing.images.each do |image| %>
+      <%= image_tag image, class: "w-1/4" %>
+    <% end %>
+  </div>
+<% end %>
+ 

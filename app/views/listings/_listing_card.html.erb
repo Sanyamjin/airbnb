@@ -1,0 +1,9 @@
+<%= link_to listing do %>
+
+    <div class="w-full">
+    <% if listing.images.attached? %>
+        <%= image_tag listing.images.first, class: "w-[250px] h-[200px] rounded-lg overflow-hidden object-cover " %>
+    <p class="text-lg font-bold"> <%= listing.title %> </p>
+        <% end %>
+    </div>
+ <%end%>
